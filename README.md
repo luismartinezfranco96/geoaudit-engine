@@ -143,7 +143,7 @@ geoaudit-engine/
 ### 1. Clone & Set Up Environment
 
 ```bash
-git clone https://github.com/<your-username>/geoaudit-engine.git
+git clone https://github.com/luismartinezfranco96/geoaudit-engine.git
 cd geoaudit-engine
 
 python -m venv .venv
