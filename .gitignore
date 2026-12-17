@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing & linters
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter & IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Environment variables & logs
+.env
+*.log
+
+# Processed data outputs (keep directory marker)
+data/processed/*
+!data/processed/.gitkeep
+
+# Explicitly allow synthetic raw geospatial benchmark files
+!data/raw/
+!data/raw/*.gpkg
+!data/raw/*.kmz
+!data/raw/*.xlsx
