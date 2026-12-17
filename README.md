@@ -11,7 +11,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-Interactive%20App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Pytest](https://img.shields.io/badge/Pytest-Verified%20Suite-0A7EA4?logo=pytest&logoColor=white)](https://docs.pytest.org/)
 
-🚀 **[Live Interactive Web GIS Demo](<(https://geoaudit-engine.streamlit.app/)>)**
+🚀 **[Live Interactive Web GIS Demo]((https://geoaudit-engine.streamlit.app/))**
 
 ---
 
